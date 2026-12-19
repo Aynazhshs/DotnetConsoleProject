@@ -26,6 +26,7 @@ using System;
             {
                 Energy = 100;
             }
+            Console.WriteLine($"{Name} поел. Энергия: {Energy}");
         }
     }
 
