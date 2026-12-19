@@ -25,7 +25,6 @@ using System;
             if (Energy > 100)
             {
                 Energy = 100;
-                Console.WriteLine($"{Name} поел. Энергия: {Energy}");
             }
         }
     }
