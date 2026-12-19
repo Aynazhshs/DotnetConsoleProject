@@ -13,7 +13,17 @@ public class Lion : Animal
 
    public override void Eat()
    {
-      Console.WriteLine($"{Name} набрасывается на еду");
-      base.Eat();
+      if(Energy >= 100)
+      {
+         Console.WriteLine($"Я не голоден мое энергия ровно {Energy}");
+         return;
+      }
+      Energy += 30;
+      if (Energy > 100)
+      {
+         Energy = 100;
+      }
+      Console.WriteLine($"{Name} поел. Энергия: {Energy}");
+     
    }
 }
