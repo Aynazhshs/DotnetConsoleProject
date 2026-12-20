@@ -54,10 +54,7 @@ switch (num1)
         AddLion();
         break;
     case 2:
-        foreach (var item in animals)
-        {
-            Console.WriteLine($"{item.Name}");
-        }
+       showAnimalsMenu();
         break;
     case 3:
        FeedAnimal();
