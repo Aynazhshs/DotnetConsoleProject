@@ -12,7 +12,7 @@ string? ReadAnimalName()
 {
     Console.WriteLine("Введите имя животого:");
     string? name = Console.ReadLine();
-    if (!string.IsNullOrWhiteSpace(name)) ;
+    if (string.IsNullOrWhiteSpace(name)) 
     {
         Console.WriteLine("Имя не должно быть пустыми");
         return null;
