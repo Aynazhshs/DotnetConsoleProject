@@ -112,7 +112,9 @@ void FeedAnimal()
     }
     if (int.TryParse(Console.ReadLine(), out int index) && index > 0 && index <= animals.Count)
     {
-        animals[index - 1].Eat();
+     var animal =   animals[index - 1];
+     animal.Eat();
+     animal.MakeSoud();
     }
     else
     {
