@@ -12,7 +12,7 @@ string? ReadAnimalName()
 {
     Console.WriteLine("Введите имя животого:");
     string? name = Console.ReadLine();
-    if (!string.IsNullOrWhiteSpace(name)) ;
+    if (string.IsNullOrWhiteSpace(name)) 
     {
         Console.WriteLine("Имя не должно быть пустыми");
         return null;
@@ -112,7 +112,9 @@ void FeedAnimal()
     }
     if (int.TryParse(Console.ReadLine(), out int index) && index > 0 && index <= animals.Count)
     {
-        animals[index - 1].Eat();
+     var animal =   animals[index - 1];
+     animal.Eat();
+     animal.MakeSoud();
     }
     else
     {
@@ -134,7 +136,7 @@ string num = Console.ReadLine();
 if (!int.TryParse(num, out int num1))
 {
     Console.WriteLine("Ввеедите число");
-    return;
+    continue;
 }
 
 switch (num1)
@@ -143,10 +145,8 @@ switch (num1)
         AddAnimalMenu();
         break;
     case 2:
-        foreach (var item in animals)
-        {
-            Console.WriteLine($"{item.Name}");
-        }
+        
+       showAnimalsMenu();
         break;
     case 3:
        FeedAnimal();
