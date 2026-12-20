@@ -143,7 +143,10 @@ switch (num1)
         AddAnimalMenu();
         break;
     case 2:
-       showAnimalsMenu();
+        foreach (var item in animals)
+        {
+            Console.WriteLine($"{item.Name}");
+        }
         break;
     case 3:
        FeedAnimal();
