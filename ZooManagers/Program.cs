@@ -136,7 +136,7 @@ string num = Console.ReadLine();
 if (!int.TryParse(num, out int num1))
 {
     Console.WriteLine("Ввеедите число");
-    return;
+    continue;
 }
 
 switch (num1)
@@ -145,6 +145,7 @@ switch (num1)
         AddAnimalMenu();
         break;
     case 2:
+        
        showAnimalsMenu();
         break;
     case 3:
