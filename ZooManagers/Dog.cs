@@ -17,6 +17,7 @@ public class Dog : Animal
         if (Energy >= 100)
         {
             Console.WriteLine($"Я сыт,не хочу кушать");
+            return;
         }
 
         Energy += 40;
